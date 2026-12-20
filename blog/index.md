@@ -34,7 +34,7 @@ tags: [quantum simulation, transformers, in-weights, statevector, capacity law]
 
 A fixed-weight transformer can host an **exact statevector quantum computer**:
 
-| | |
+| aspect | how it works |
 |---|---|
 | **state** | `ψ ∈ C^(2^n)`, stored as a real activation vector of length `D = 2^(n+1)` (Re ψ ; Im ψ) |
 | **gate** | structured 2×2 linear map on the state in `O(2^n)` (numba kernel) |
