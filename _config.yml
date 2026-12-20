@@ -1,0 +1,18 @@
+theme: minima
+title: "QPU-in-weights note"
+description: "Research blog: an exact statevector quantum simulator inside fixed transformer weights (draft v1)"
+author: ArborPopuli
+plugins:
+  - jekyll-relative-links
+exclude:
+  - AGENT_PROMPT.md
+  - handoff
+  - blog/results
+  - blog/CITATION.cff
+  - blog/CITATION.bib
+  - blog/LICENSE
+  - blog/REFERENCES.md
+  - blog/preprint_qpu_in_weights_v1.md
+  - blog/preprint_qpu_in_weights_v1.pdf
+  - blog/capacity_law_plot.png
+  - blog/README.md
