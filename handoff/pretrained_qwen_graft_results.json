@@ -1,0 +1,18 @@
+{
+  "scope": {
+    "model": "Qwen2.5-1.5B-Instruct-bf16 (local, pretrained)",
+    "hidden_d": 1536,
+    "n_qubits": 9,
+    "dstate_slots": 1024,
+    "gates": "12 H + 12 CNOT, random qubits seed=0",
+    "precision": "embedding bf16->fp32; gates fp32; engine complex64",
+    "python": "3.14.7",
+    "torch": "2.15.0",
+    "numpy": "2.5.4"
+  },
+  "pretrained_embedding_row0_norm": 1.0328549146652222,
+  "pretrained_embedding_row0_nonzero": 1536,
+  "max_abs_diff_vs_engine": 4.364448802363086e-09,
+  "graft_forward_ms": 4.338250000728294,
+  "n_max_from_capacity_law": 9
+}

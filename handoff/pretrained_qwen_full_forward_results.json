@@ -1,0 +1,25 @@
+{
+  "scope": {
+    "model": "Qwen2.5-1.5B-Instruct-bf16 (local, pretrained, transformers 5.27.1)",
+    "forward": "real forward on prompt 'The capital of France is', last-token hidden",
+    "hidden_d": 1536,
+    "n_qubits": 9,
+    "dstate_slots": 1024,
+    "gates": "12 H + 12 CNOT, random qubits seed=0",
+    "precision": "model loaded fp32 (original bf16); gates fp32; engine complex64",
+    "python": "3.14.7",
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "transformers": "5.27.1"
+  },
+  "logits_shape": [
+    1,
+    5,
+    151936
+  ],
+  "top_token_id": 12095,
+  "top_token_text": " Paris",
+  "max_abs_diff_vs_engine": 4.364448802363086e-09,
+  "graft_forward_ms": 1.967999996850267,
+  "n_max_from_capacity_law": 9
+}

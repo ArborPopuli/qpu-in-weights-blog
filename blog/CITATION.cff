@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below (see preferred-citation, or the GitHub URL)."
+type: software
+title: "A 30-qubit quantum computer inside transformer weights: an in-weights statevector simulator at the capacity limit"
+authors:
+  - name: "ArborPopuli"
+version: "0.1.0"
+date-released: "2026-12-20"
+license: "MIT"
+url: "https://github.com/ArborPopuli/qpu-in-weights-blog"
+repository-code: "https://github.com/ArborPopuli/qpu-in-weights-blog"
+keywords:
+  - quantum circuit simulation
+  - statevector simulator
+  - transformer weights
+  - in-weights computation
+  - capacity law
+  - quantum computing
+abstract: >-
+  A fixed-weight transformer can host an exact statevector quantum circuit simulator.
+  The state is a real activation vector of length 2^(n+1); a gate is a structured 2x2
+  linear map applied in O(2^n). This reaches n = 30 qubits exact (8.6 GB, 0.25 s/gate)
+  on a CPU and runs a 6-qubit 24-gate circuit in 3.8 microseconds (1.7e8x vs QwenQPU).
+  It supports a universal gate set, mid-circuit measurement with classical feed-forward,
+  noise, an algorithm suite (QFT, QPE, Grover, QAOA, VQE, QEC, TFIM), representations
+  beyond the 2^n wall (MPS n=100, Clifford n=2000-10000, sparse n=40-64), and states the
+  capacity law 2^(n+1) <= d for a hidden width d.
+preferred-citation:
+  type: article
+  title: "A 30-qubit quantum computer inside transformer weights: an in-weights statevector simulator at the capacity limit"
+  authors:
+    - name: "ArborPopuli"
+  year: 2026
+  url: "https://github.com/ArborPopuli/qpu-in-weights-blog"
+  notes: "GitHub research blog, draft v1 (2026-12-20); code and data in the same repository"

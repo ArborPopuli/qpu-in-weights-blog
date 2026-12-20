@@ -1,0 +1,40 @@
+{
+  "scope": {
+    "n": 6,
+    "gates": "12 H + 12 CNOT (24 total)",
+    "precision": "engine complex64; qiskit complex128",
+    "machine": "Apple Silicon Mac, 8-core CPU, 64GB unified (handoff claim)",
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "engine": "qpu_v4_engine.py (numba prange) + qpu_v4_circuit_driver.py",
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "reps": 30,
+    "statistic": "median wall time over reps after 3 warmups"
+  },
+  "fidelity_engine_vs_driver": 0.9999999999999991,
+  "fidelity_engine_vs_qiskit_statevector": 0.9999999999999991,
+  "fidelity_engine_vs_aer_simulator": 0.9999999999999991,
+  "times_us_median": {
+    "our_engine_per_gate_loop": {
+      "median": 1938.1874990358483,
+      "min": 1114.4169984618202,
+      "max": 2619.5419995929115
+    },
+    "our_fused_circuit_driver": {
+      "median": 10.458003089297563,
+      "min": 10.333998943679035,
+      "max": 11.250005627516657
+    },
+    "qiskit_statevector_from_instruction": {
+      "median": 339.20849818969145,
+      "min": 331.87499502673745,
+      "max": 380.95800118753687
+    },
+    "qiskit_aer_simulator_backend": {
+      "median": 316.22949973098,
+      "min": 276.83300140779465,
+      "max": 444.9580010259524
+    }
+  }
+}
